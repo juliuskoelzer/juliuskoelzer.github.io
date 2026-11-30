@@ -54,8 +54,7 @@ by <strong><a href="https://juliuskoelzer.de/">Julius Kölzer</a></strong> · No
 
 Note: I read the book in its German edition, <em>Antifaschistische Wirtschaftspolitik</em> (Suhrkamp
 2026). Page numbers in parentheses refer to that edition. Quotations from the book and from other
-German-language sources are my own translations from the German and may differ from the wording of
-the English original (Random House 2026).
+German-language sources are my own translations.
 
 </p>
 
