@@ -69,6 +69,12 @@ author_profile: true
 
 <div class="blog-container">
   <div class="blog-card">
+    <img src="/images/weber26_social.jpg" alt="Book Review: Isabella M. Weber, Antifaschistische Wirtschaftspolitik" class="blog-card-img">
+    <h3><a href="/weber-antifascist-economic-policy/">Book Review: Isabella M. Weber, <i>Antifaschistische Wirtschaftspolitik</i></a></h3>
+    <p>Julius Kölzer. Blog post, November 2026 (in English). Translation of a review for <i>Portal für Politikwissenschaft</i>.</p>
+  </div>
+
+  <div class="blog-card">
     <img src="/images/afdeink26_social.jpg" alt="Right on the Money? What income tells us about AfD support" class="blog-card-img">
     <h3><a href="/afd-income-2025/">Right on the Money? What income tells us about AfD support</a></h3>
     <p>Julius Kölzer. Blog post, October 2026 (in English).</p>
