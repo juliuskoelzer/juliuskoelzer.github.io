@@ -1,12 +1,12 @@
 ---
 layout: page
-title: "Book Review: Isabella M. Weber, Antifaschistische Wirtschaftspolitik"
-description: "English translation of my review of Isabella M. Weber's book on antifascist economic policy, originally published in German on Portal für Politikwissenschaft."
+title: "Book Review: Isabella M. Weber, Anti-Fascist Economics"
+description: "English translation of my review of Isabella M. Weber's book Anti-Fascist Economics, originally published in German on Portal für Politikwissenschaft."
 header:
   image: weber26_social.jpg
   image_width: 1200
   image_height: 600
-  image_alt: "Book Review: Isabella M. Weber, Antifaschistische Wirtschaftspolitik"
+  image_alt: "Book Review: Isabella M. Weber, Anti-Fascist Economics"
 permalink: /weber-antifascist-economic-policy/
 author_profile: true
 published: true
@@ -21,7 +21,7 @@ published: true
 
 <h1 class="ltw-hero-title">
 
-Book Review: Isabella M. Weber, <br>Antifaschistische Wirtschaftspolitik
+Book Review: Isabella M. Weber, <br>Anti-Fascist Economics
 
 </h1>
 
@@ -38,8 +38,8 @@ U.S. Office of Price Administration, 1945,
 
 <p class="ltw-standfirst">
 
-This is an English translation of my review of Isabella M. Weber's book <em>Antifaschistische
-Wirtschaftspolitik</em> (Suhrkamp 2026),
+This is an English translation of my review of Isabella M. Weber's book <em>Anti-Fascist Economics:
+In Defense of Affordability, Dignity, and Democracy</em>,
 <a href="https://www.pw-portal.de/demokratie-und-frieden/ueberblick/isabella-m-weber-antifaschistische-wirtschaftspolitik">originally published in German on Portal für Politikwissenschaft</a>.
 
 </p>
@@ -52,9 +52,10 @@ by <strong><a href="https://juliuskoelzer.de/">Julius Kölzer</a></strong> · No
 
 <p class="ltw-disclaimer">
 
-Note: I read the book in its German edition. Page numbers in parentheses refer to that edition.
-Quotations from the book and from other German-language sources are my own translations from the
-German and may differ from the wording of an English edition.
+Note: I read the book in its German edition, <em>Antifaschistische Wirtschaftspolitik</em> (Suhrkamp
+2026). Page numbers in parentheses refer to that edition. Quotations from the book and from other
+German-language sources are my own translations from the German and may differ from the wording of
+the English original (Random House 2026).
 
 </p>
 
