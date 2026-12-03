@@ -274,6 +274,11 @@ defaults:
       layout: talk
       author_profile: true
       share: true
+  # unlisted map (Mind the GAP rail network), kept out of sitemap.xml
+  - scope:
+      path: "maps/bahnnetz-7lt3ig"
+    values:
+      sitemap: false
 
 
 # Sass/SCSS
