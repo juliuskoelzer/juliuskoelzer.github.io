@@ -279,11 +279,6 @@ defaults:
       path: "maps/bahnnetz-7lt3ig"
     values:
       sitemap: false
-  # unlisted page (Curryfreunde Westberlin), kept out of sitemap.xml
-  - scope:
-      path: "maps/curryfreunde-k7x2qm"
-    values:
-      sitemap: false
 
 
 # Sass/SCSS
