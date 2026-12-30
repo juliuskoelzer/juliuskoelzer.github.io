@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#17102b">
 <title>Curryfreunde Westberlin – Budenranking</title>
 <meta name="robots" content="noindex, nofollow">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
@@ -194,7 +195,33 @@
     .tiles { grid-template-columns: 1fr 1fr; }
     .grid2 { grid-template-columns: 1fr; }
     .row, .axis { grid-template-columns: 110px 1fr 40px; }
+    .moon { left: auto; right: 150px; top: 20px; }
+    h2 { margin-top: 34px; }
+    .search input { font-size: 16px; }
+    #map { height: min(62vh, 480px); }
+    .tile { padding: 12px 13px; }
+    .tile .v { font-size: 26px; }
+    .panel { padding: 14px 14px 16px; }
+    /* Rankings pro Person: alle Spalten möglichst ohne Wischen */
+    #per { font-size: 13px; }
+    #per th.num, #per td.rk { display: none; }
+    #per th, #per td { padding: 6px 2px; }
+    #per td.nm, #per th.nm { max-width: 80px; padding-left: 8px; overflow: hidden; text-overflow: ellipsis; }
+    #per td.cell { padding: 4px 1px; }
+    #per td.cell span { width: 34px; height: 24px; font-size: 12.5px; }
+    #per thead th { font-size: 9.5px; letter-spacing: 0; }
+    #per th small { display: none; }
+    .foto.gross { width: 32px; height: 32px; }
+    /* Geschmacksvergleich */
+    #corr th, #corr td { padding: 2px; }
+    #corr td span { height: 32px; font-size: 12px; }
+    #corr th.side { font-size: 12.5px; padding-right: 5px; }
+    .pin { width: 34px; height: 34px; font-size: 12px; }
+    .legend { flex-wrap: wrap; }
+    .legend i { width: 110px; }
   }
+  .touchhint { display: none; }
+  @media (pointer: coarse) { .touchhint { display: inline; } }
 </style>
 </head>
 <body>
@@ -289,7 +316,7 @@
       <ul id="hits"></ul>
     </div>
     <div id="map"></div>
-    <div class="legend"><span>2</span><i id="scalebar"></i><span>10 Punkte</span></div>
+    <div class="legend"><span>2</span><i id="scalebar"></i><span>10 Punkte</span><span class="touchhint" style="margin-left:auto">Karte mit zwei Fingern bewegen</span></div>
   </div>
 
   <h2><svg class="ic" aria-hidden="true"><use href="#i-wurst"/></svg>Rankings pro Person</h2>
@@ -446,7 +473,9 @@ sortiert.forEach((b, i) => {
 
 // ---------- Karte ----------
 if (!window.L) $("#map").innerHTML = '<p style="padding:20px">Die Karte braucht eine Internetverbindung.</p>';
-const map = window.L && L.map("map", { scrollWheelZoom: false });
+// Auf dem Handy verschiebt ein Finger die Seite, zwei Finger die Karte
+const touch = matchMedia("(pointer: coarse)").matches;
+const map = window.L && L.map("map", { scrollWheelZoom: false, dragging: !touch, tap: false });
 const alleOrte = window.L && L.latLngBounds(BUDEN.map(b => b.loc)).pad(0.1);
 if (map) {
 L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
